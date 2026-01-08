@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "admintools",
+  "version": "${version}",
+  "name": "AdminTools",
+  "description": "Tools for server administration",
+  "authors": [],
+  "contact": {},
+  "license": "GPL-3.0",
+  "icon": "assets/admintools/icon.png",
+  "environment": "server",
+  "entrypoints": {
+    "main": [
+      "com.metype.admintools.Admintools"
+    ]
+  },
+  "mixins": [
+    "admintools.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
